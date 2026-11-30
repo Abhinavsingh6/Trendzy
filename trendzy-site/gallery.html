@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Filter and save outfit looks loaded from an XML catalogue.">
+<title>Gallery | Trendzy</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="Trendzy home">Trend<span>zy</span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+    <button class="icon-btn" id="themeBtn" type="button">Dark mode</button>
+    <span class="saved-pill" id="savedCount" aria-live="polite">&#9829; 0 saved</span>
+  </div>
+</header>
+<main>
+
+<div class="container section">
+  <div class="section-head">
+    <div><p class="eyebrow">Outfit gallery</p><h1 style="font-size:clamp(2rem,5vw,3rem)">All looks</h1></div>
+    <p>The looks come from an XML file. Filter, search and save the ones you like.</p>
+  </div>
+  <div class="chips" id="catChips" role="group" aria-label="Styling category"></div>
+  <div class="toolbar">
+    <div class="field grow"><label for="search">Search</label><input type="search" id="search" placeholder="Try linen, sneakers or navy"></div>
+    <div class="field"><label for="season">Season</label>
+      <select id="season"><option>All</option><option>Summer</option><option>Monsoon</option><option>Autumn</option><option>Winter</option></select></div>
+    <div class="field"><label for="sort">Sort by</label>
+      <select id="sort"><option value="default">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name</option></select></div>
+    <label class="checkline" style="padding-bottom:10px"><input type="checkbox" id="savedOnly"> Saved only</label>
+    <button class="btn secondary" id="resetBtn" type="button">Reset</button>
+  </div>
+  <p class="result-count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+
+  <section class="xml-panel" aria-labelledby="xmlTitle">
+    <h2 id="xmlTitle" style="font-size:1.3rem">About the XML data</h2>
+    <p class="muted" style="margin:6px 0 14px">The catalogue is stored in <code>data/looks.xml</code>. The page parses it with the browser's XML parser and reports whether it is well-formed.</p>
+    <p class="status"><span class="dot" id="xmlDot"></span><span id="xmlStatus">Checking XML&hellip;</span></p>
+    <div class="btn-row" style="margin-top:14px">
+      <button class="btn secondary" id="goodBtn" type="button">Re-check looks.xml</button>
+      <button class="btn secondary" id="breakBtn" type="button">Test a broken XML string</button>
+    </div>
+    <p id="breakOut" aria-live="polite" style="margin-top:10px"></p>
+    <details><summary>View looks.xml</summary><pre id="xmlRaw"></pre></details>
+  </section>
+</div>
+<dialog id="lookDialog" aria-labelledby="dlgTitle">
+  <div class="dialog-body" id="dlgBody"></div>
+  <button class="small-btn dialog-close" id="dlgClose" type="button">Close</button>
+</dialog>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Trendzy &middot; Online Fashion Styling Website &middot; Web Technology Lab project</p>
+    <nav aria-label="Footer navigation"><ul><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+  </div>
+</footer>
+<script src="js/xmlloader.js"></script>
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+<script src="js/looks-data.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Book a one-to-one styling session with Trendzy.">
+<title>Book a session | Trendzy</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="Trendzy home">Trend<span>zy</span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html" aria-current="page">Book a session</a></li></ul></nav>
+    <button class="icon-btn" id="themeBtn" type="button">Dark mode</button>
+    <span class="saved-pill" id="savedCount" aria-live="polite">&#9829; 0 saved</span>
+  </div>
+</header>
+<main>
+
+<div class="container section">
+  <div class="section-head">
+    <div><p class="eyebrow">Personal styling</p><h1 style="font-size:clamp(2rem,5vw,3rem)">Book a session</h1></div>
+    <p>Tell us what you need and we will plan a look for you.</p>
+  </div>
+  <div class="two-col" style="grid-template-columns:1.6fr 1fr">
+    <section class="panel" aria-labelledby="formTitle">
+      <h2 id="formTitle" style="font-size:1.4rem">Your details</h2>
+      <form id="bookForm" novalidate>
+        <div class="form-grid" style="margin-top:16px">
+          <div class="field"><label for="fullname">Full name</label><input type="text" id="fullname" autocomplete="name" placeholder="Your name"><span class="error" id="fullnameErr"></span></div>
+          <div class="field"><label for="email">Email</label><input type="email" id="email" autocomplete="email" placeholder="name@example.com"><span class="error" id="emailErr"></span></div>
+          <div class="field"><label for="phone">Mobile number</label><input type="tel" id="phone" autocomplete="tel" inputmode="numeric" maxlength="10" placeholder="10 digits"><span class="error" id="phoneErr"></span></div>
+          <div class="field"><label for="session">Session type</label>
+            <select id="session"><option value="">Choose one</option><option>Wardrobe review</option><option>Event styling</option><option>Personal shopping</option><option>Colour analysis</option></select><span class="error" id="sessionErr"></span></div>
+          <div class="field"><label for="date">Preferred date</label><input type="date" id="date"><span class="error" id="dateErr"></span></div>
+          <div class="field"><label for="budget">Budget: <output id="budgetOut" for="budget">&#8377;5,000</output></label><input type="range" id="budget" min="1000" max="20000" step="500" value="5000"></div>
+          <fieldset class="full"><legend>Style direction</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="style" value="Classic"> Classic</label>
+              <label><input type="radio" name="style" value="Street"> Street</label>
+              <label><input type="radio" name="style" value="Romantic"> Romantic</label>
+              <label><input type="radio" name="style" value="Bold"> Bold</label>
+            </div><span class="error" id="styleErr"></span></fieldset>
+          <div class="field full"><label for="message">What should we know? <span class="hint" id="counter">0 / 200</span></label>
+            <textarea id="message" rows="4" placeholder="Occasion, sizes, colours you love or avoid"></textarea><span class="error" id="messageErr"></span></div>
+          <div class="full"><label class="checkline"><input type="checkbox" id="terms"> I agree to be contacted about this request.</label><span class="error" id="termsErr"></span></div>
+        </div>
+        <div class="btn-row" style="margin-top:6px"><button class="btn" type="submit">Send request</button><button class="btn secondary" type="reset">Clear form</button></div>
+      </form>
+      <div class="summary" id="summary" hidden aria-live="polite"></div>
+    </section>
+    <aside class="aside-card" aria-labelledby="asideTitle">
+      <h2 id="asideTitle" style="font-size:1.25rem">What happens next</h2>
+      <ol>
+        <li>We read your request within a day.</li>
+        <li>A stylist calls to confirm the time.</li>
+        <li>You get a lookbook after the session.</li>
+      </ol>
+      <h3 style="margin-top:20px">Session guide</h3>
+      <ul>
+        <li>Wardrobe review: 60 minutes</li>
+        <li>Event styling: 45 minutes</li>
+        <li>Personal shopping: 2 hours</li>
+        <li>Colour analysis: 30 minutes</li>
+      </ul>
+    </aside>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Trendzy &middot; Online Fashion Styling Website &middot; Web Technology Lab project</p>
+    <nav aria-label="Footer navigation"><ul><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+  </div>
+</footer>
+<script src="js/xmlloader.js"></script>
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
