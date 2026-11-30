@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Outfit finder and style quiz.">
+<title>Stylist | Trendzy</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="Trendzy home">Trend<span>zy</span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html" aria-current="page">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+    <button class="icon-btn" id="themeBtn" type="button">Dark mode</button>
+    <span class="saved-pill" id="savedCount" aria-live="polite">&#9829; 0 saved</span>
+  </div>
+</header>
+<main>
+
+<div class="container section">
+  <div class="section-head">
+    <div><p class="eyebrow">Your personal stylist</p><h1 style="font-size:clamp(2rem,5vw,3rem)">Find your look</h1></div>
+    <p>Use the finder for a quick outfit, or take the quiz to learn your style.</p>
+  </div>
+
+  <section class="panel two-col" aria-labelledby="finderTitle" style="margin-bottom:28px">
+    <div>
+      <h2 id="finderTitle">Outfit finder</h2>
+      <form id="finderForm" novalidate>
+        <div class="field"><label for="occ">Occasion</label>
+          <select id="occ"><option>Casual</option><option selected>Office</option><option>Evening</option><option>Street</option><option>Festive</option></select></div>
+        <div class="field"><label for="wx">Weather</label>
+          <select id="wx"><option value="Summer">Hot and humid</option><option value="Monsoon">Rainy</option><option value="Autumn">Mild</option><option value="Winter" selected>Cool</option></select></div>
+        <div class="field"><label for="budget">Budget: <output id="budgetOut" for="budget">&#8377;6,000</output></label>
+          <input type="range" id="budget" min="2000" max="9000" step="500" value="6000"></div>
+        <button class="btn" type="submit">Show my outfit</button>
+      </form>
+    </div>
+    <div class="result-box" id="finderResult" aria-live="polite"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="quizTitle">
+    <h2 id="quizTitle">Style quiz</h2>
+    <p class="muted" style="margin-top:6px">Five questions, one result.</p>
+    <div class="progress" aria-hidden="true"><span id="quizBar"></span></div>
+    <form id="quizForm" style="display:block"></form>
+    <div id="quizResult" aria-live="polite"></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Trendzy &middot; Online Fashion Styling Website &middot; Web Technology Lab project</p>
+    <nav aria-label="Footer navigation"><ul><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+  </div>
+</footer>
+<script src="js/xmlloader.js"></script>
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+<script src="js/looks-data.js"></script>
+<script src="js/stylist.js"></script>
+</body>
+</html>
