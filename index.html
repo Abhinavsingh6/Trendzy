@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Trendzy: fashion collections, styling categories, outfit suggestions and image galleries.">
+<title>Home | Trendzy</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="Trendzy home">Trend<span>zy</span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+    <button class="icon-btn" id="themeBtn" type="button">Dark mode</button>
+    <span class="saved-pill" id="savedCount" aria-live="polite">&#9829; 0 saved</span>
+  </div>
+</header>
+<main>
+
+<div class="container">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div>
+      <p class="eyebrow">Winter 2026 edit</p>
+      <h1 id="heroTitle">Get dressed with a plan, not a guess.</h1>
+      <p class="lead">Browse seasonal collections, pick the occasion, and see complete outfits with colours that work together. Save the looks you like.</p>
+      <div class="btn-row">
+        <a class="btn" href="gallery.html">Browse the gallery</a>
+        <a class="btn secondary" href="stylist.html">Find my style</a>
+      </div>
+    </div>
+    <div class="board" id="board" aria-label="Featured outfits"></div>
+  </section>
+
+  <section class="section" aria-labelledby="catTitle">
+    <div class="section-head">
+      <h2 id="catTitle">Styling categories</h2>
+      <p>Start with the kind of day you are dressing for.</p>
+    </div>
+    <ul class="cat-list">
+      <li><a href="gallery.html#Casual">Casual<small data-count="Casual">&nbsp;</small></a></li>
+      <li><a href="gallery.html#Office">Office<small data-count="Office">&nbsp;</small></a></li>
+      <li><a href="gallery.html#Evening">Evening<small data-count="Evening">&nbsp;</small></a></li>
+      <li><a href="gallery.html#Street">Street<small data-count="Street">&nbsp;</small></a></li>
+      <li><a href="gallery.html#Festive">Festive<small data-count="Festive">&nbsp;</small></a></li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="lotdTitle">
+    <div class="section-head">
+      <h2 id="lotdTitle">Look of the day</h2>
+      <button class="btn secondary" id="shuffleBtn" type="button">Show another look</button>
+    </div>
+    <article class="lotd" id="lotd" aria-live="polite"></article>
+  </section>
+
+  <section class="section" aria-labelledby="howTitle">
+    <div class="section-head"><h2 id="howTitle">How Trendzy works</h2></div>
+    <ol class="steps">
+      <li><strong>Pick a collection</strong>Choose the season you are dressing for.</li>
+      <li><strong>Browse looks</strong>Filter the gallery by category, season or price.</li>
+      <li><strong>Take the quiz</strong>Find out your style and get matching outfits.</li>
+      <li><strong>Book a stylist</strong>Send a request for a one-to-one session.</li>
+    </ol>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Trendzy &middot; Online Fashion Styling Website &middot; Web Technology Lab project</p>
+    <nav aria-label="Footer navigation"><ul><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="stylist.html">Stylist</a></li><li><a href="contact.html">Book a session</a></li></ul></nav>
+  </div>
+</footer>
+<script src="js/xmlloader.js"></script>
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+<script src="js/looks-data.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
